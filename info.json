@@ -1,0 +1,11 @@
+{
+  "name": "factokyo-drift",
+  "version": "0.3.0",
+  "title": "Factokyo Drift",
+  "author": "tbarusseau",
+  "factorio_version": "2.1",
+  "description": "Arcade drift handling for the vanilla car. Hold the handbrake, or brake mid-corner, to break traction, hold the slide on countersteer, and lay rubber. Adds no vehicle of its own, and includes an optional absolute WASD steering mode that keeps the full drift model.",
+  "dependencies": [
+    "base >= 2.1.0"
+  ]
+}
